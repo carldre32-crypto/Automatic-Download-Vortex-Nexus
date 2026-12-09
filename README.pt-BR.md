@@ -26,27 +26,18 @@ Se não encontrar um botão, ele fica esperando até aparecer, sem rolar a tela 
 
 ## Instalação
 
+1. Baixe os arquivos deste repositório do GitHub (**Code → Download ZIP**) e extraia.
+2. Abra o terminal na pasta extraída e instale as dependências:
+
 ```bash
-git clone https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
-cd SEU_REPOSITORIO
 pip install pyautogui pillow opencv-python
 ```
 
-## Preparando as imagens
+## Imagens
 
-O bot localiza os botões por imagem, então você precisa de dois recortes **da sua própria tela** (o tamanho e o tema mudam de PC para PC):
+As imagens dos botões (`manual.png` e `slow.png`) já estão incluídas no repositório. Elas funcionam com o Vortex e o Nexus Mods em **inglês**, com zoom de 100% no navegador.
 
-1. Abra o Vortex até aparecer a janela **Download mod**.
-2. Pressione `Win + Shift + S` e recorte **apenas o botão "Download manually"**.
-3. Salve como `manual.png` na pasta do projeto.
-4. Abra a página do mod no Nexus Mods até aparecer a tela com os dois planos.
-5. Recorte **apenas o botão "Slow download"** e salve como `slow.png` na mesma pasta.
-
-Dicas para um bom recorte:
-
-- Recorte só o botão, com pouca margem.
-- Use o mesmo zoom do navegador na hora do recorte e na hora de rodar o bot (por exemplo, 100%).
-- O botão "Slow download" precisa estar visível sem rolar a página. Se não estiver, diminua o zoom (`Ctrl -`) antes de recortar.
+Se o bot não detectar os botões (outro idioma, tema, escala de tela ou zoom), faça seus próprios recortes com `Win + Shift + S`, recortando só o botão, e substitua os arquivos mantendo os mesmos nomes.
 
 ## Como usar
 
@@ -87,12 +78,8 @@ No topo do `bot_download.py`:
 ```
 .
 ├── bot_download.py   # o bot
-├── manual.png        # recorte do botão "Download manually" (você cria)
-├── slow.png          # recorte do botão "Slow download" (você cria)
+├── manual.png        # imagem do botão "Download manually"
+├── slow.png          # imagem do botão "Slow download"
 ├── README.md         # English
 └── README.pt-BR.md   # Português
 ```
-
-## Licença
-
-Escolha uma licença (por exemplo, MIT) antes de publicar.

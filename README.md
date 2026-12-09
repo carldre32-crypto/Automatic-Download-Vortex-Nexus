@@ -26,27 +26,18 @@ If it can't find a button, it just keeps waiting until it shows up. It never scr
 
 ## Installation
 
+1. Download the files from this GitHub repository (**Code → Download ZIP**) and extract them.
+2. Open a terminal in the extracted folder and install the dependencies:
+
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
-cd YOUR_REPOSITORY
 pip install pyautogui pillow opencv-python
 ```
 
-## Preparing the images
+## Images
 
-The bot finds the buttons by image, so you need two screenshots **from your own screen** (size and theme vary from PC to PC):
+The button images (`manual.png` and `slow.png`) are already included in the repository. They work with Vortex and Nexus Mods set to **English**, at 100% browser zoom.
 
-1. Open Vortex until the **Download mod** window appears.
-2. Press `Win + Shift + S` and crop **only the "Download manually" button**.
-3. Save it as `manual.png` in the project folder.
-4. Open the mod page on Nexus Mods until the screen with the two plans appears.
-5. Crop **only the "Slow download" button** and save it as `slow.png` in the same folder.
-
-Tips for a good crop:
-
-- Crop just the button, with little margin.
-- Use the same browser zoom when cropping and when running the bot (e.g. 100%).
-- The "Slow download" button must be visible without scrolling. If it isn't, zoom out (`Ctrl -`) before cropping.
+If the bot doesn't detect the buttons (different language, theme, screen scale or zoom), take your own crops with `Win + Shift + S`, cropping only the button, and replace the files with the same names.
 
 ## Usage
 
@@ -87,12 +78,8 @@ At the top of `bot_download.py`:
 ```
 .
 ├── bot_download.py   # the bot
-├── manual.png        # crop of the "Download manually" button (you create it)
-├── slow.png          # crop of the "Slow download" button (you create it)
+├── manual.png        # image of the "Download manually" button
+├── slow.png          # image of the "Slow download" button
 ├── README.md         # English
 └── README.pt-BR.md   # Português
 ```
-
-## License
-
-Pick a license (e.g. MIT) before publishing.
